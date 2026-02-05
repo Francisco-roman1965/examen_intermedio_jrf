@@ -1,0 +1,11 @@
+from django.contrib import admin
+
+from pedido.models import Pedido
+# Register your models here.
+
+#admin.site.register(Pedido)
+@admin.register(Pedido)
+class PedidoAdmin(admin.ModelAdmin):
+    list_display = ('fecha', 'clientes')
+
+
